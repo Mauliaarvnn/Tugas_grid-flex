@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 3</title>
+    <style>
+        
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      display: grid;
+      grid-template-areas: 
+        "logo nav";
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto 1fr 1fr;
+      gap: 15px;
+    }
+
+    .main {
+      grid-area: logo / logo / nav / nav;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      height: 50px;
+      padding: 0 60px 0 15px;
+      margin: 20px auto 0 auto;
+      background-color: beige;
+    }
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+        <div class="logo">Logo</div>
+        <div class="nav">Navigation</div>
+    </div>
+
+    <div class="kotak"> 
+    <div class="kotak1">
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+    </div>
+
+    <div class="kotak2">
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+    </div>
+
+    <div class="kotak3">
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+    </div>
+
+    <div class="kotak4">
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+        <p>  </p>
+    </div>
+    </div>
+</body>
+</html>

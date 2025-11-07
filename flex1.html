@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Maya 2</title>
+  <style>
+
+    * {
+      box-sizing: border-box;
+      }
+
+    .container, .nav, .head, .content, .footer {
+       border-radius: 10px;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    .grid1 {
+      margin: 50px 0;
+    }
+    
+    .container {
+      width: 90%;
+      height: 50px;
+      display: flex;
+      padding-left: 10px;
+      align-items: center;
+      background-color: #2a6541;
+      margin: 0 auto;
+      margin-top: 20px;
+    }
+
+    .logo {
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .nav {
+      width: 90%;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      background-color: #5da077;
+      margin: 5px auto;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    .navigation {
+    color: white;
+    font-size: 16px;
+    font-weight: semi-bold;
+    }
+
+    .head {
+      width: 90%;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      background-color: #2a6541;
+      margin: 5px auto;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    .header {
+      color: white;
+      font-size: 20px;
+      font-weight: semi-bold;
+      display: flex;
+    }
+
+    
+  .content {
+    width: 90%;
+    height: 250px;
+    display: flex;
+    gap: 15px; /* jarak antar kotak */
+    margin: 15px auto;
+    }
+
+  .sidebar {
+    flex: 1; /* bagian sempit */
+    background-color: #5da077;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: semi-bold;
+    border-radius: 10px; 
+    }
+
+  .body {
+    flex: 3; /* bagian lebih lebar */
+    background-color: #2a6541;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: semi-bold;
+    border-radius: 10px; 
+    }
+
+    .footer {
+      width: 90%;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      margin: 5px auto;
+      justify-content: center;
+      color: white;
+      font-size: 20px;
+      font-weight: semi-bold;
+    }
+
+    
+
+    
+  </style>
+</head>
+<body>
+
+  <div class="grid1"> 
+  <div class="container">
+    <div class="logo">Logo</div>
+  </div>
+
+  <div class="nav">
+    <nav class="navigation">Navigation</nav>
+    </div>
+
+  <div class="head">
+    <div class="header">Header/Banner</div>
+  </div>
+
+  <div class="content">
+    <div class="sidebar">Side Bar</div>
+    <div class="body">Body Area</div>
+  </div> 
+
+  <div class="container">
+    <div class="footer">Footer</div>
+  </div>
+  </div>
+</body>
+</html>
